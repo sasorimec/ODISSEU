@@ -1,0 +1,51 @@
+# Dependências e saídas locais
+node_modules/
+dist/
+out/
+coverage/
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credenciais, chaves e configuração privada
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.local.json
+.npmrc
+credentials.json
+secrets.json
+
+# Perfis do Electron, histórico, backups e configurações da instalação
+userData/
+qaProfile/
+Local Storage/
+IndexedDB/
+Session Storage/
+Cache/
+ODISSEU-Manutencao/
+backups/
+conversas*.bin
+widget.json
+*.db
+*.sqlite*
+acesso-atual.txt
+
+# Pesos e executáveis do ambiente Windows
+*.onnx
+*.gguf
+*.safetensors
+*.exe
+*.dll
+ggml-*.bin
+
+
+# Configuração opcional de acesso à sua versão web
+desktop/public-qr.png

@@ -1,0 +1,4 @@
+desktop/reader.js
+desktop/pdf*.mjs
+desktop/documentation/build/
+web/

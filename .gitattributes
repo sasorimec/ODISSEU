@@ -1,0 +1,12 @@
+# Preserva os bytes dos arquivos comparados pelo atualizador do Windows.
+* -text
+*.png binary
+*.ico binary
+*.ttf binary
+*.wav binary
+*.mp3 binary
+*.wasm binary
+*.min.mjs linguist-generated
+**/reader.js linguist-generated
+web/wllama.js linguist-vendored
+
